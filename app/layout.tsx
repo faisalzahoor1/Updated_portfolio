@@ -29,15 +29,15 @@ export const metadata: Metadata = {
     siteName: site.name,
     title: `${site.name} | Full Stack Developer`,
     description: shortDescription,
-    images: [{ url: "/assets/profile.jpg", width: 480, height: 480, alt: `${site.name} — Full Stack Developer` }],
+    images: [{ url: "/assets/faisal-zahoor.jpg", width: 800, height: 800, alt: `${site.name} — Full Stack Developer` }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} | Full Stack Developer`,
     description: shortDescription,
-    images: ["/assets/profile.jpg"],
+    images: ["/assets/faisal-zahoor.jpg"],
   },
-  icons: { icon: "/assets/favicon.svg?v=3", apple: "/assets/profile.jpg" },
+  icons: { icon: "/assets/favicon.svg?v=3", apple: "/assets/faisal-zahoor.jpg" },
 };
 
 export const viewport: Viewport = {
@@ -52,7 +52,7 @@ const jsonLd = {
   "@type": "Person",
   name: site.name,
   url: site.url,
-  image: `${site.url}/assets/profile.jpg`,
+  image: `${site.url}/assets/faisal-zahoor.jpg`,
   jobTitle: "Full Stack Developer",
   email: `mailto:${site.email}`,
   telephone: site.phoneIntl,

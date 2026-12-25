@@ -11,7 +11,7 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: "#2563eb",
     icons: [
       { src: "/assets/favicon.svg?v=3", sizes: "any", type: "image/svg+xml" },
-      { src: "/assets/profile.jpg", sizes: "480x480", type: "image/jpeg" },
+      { src: "/assets/faisal-zahoor.jpg", sizes: "800x800", type: "image/jpeg" },
     ],
   };
 }

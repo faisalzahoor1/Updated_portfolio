@@ -81,7 +81,7 @@ export default function Home() {
               <div className="avatar" data-tilt="">
                 <div className="avatar__ring" />
                 <div className="avatar__img">
-                  <Image src="/assets/profile.jpg" alt="Portrait of Faisal Zahoor" width={480} height={480} priority sizes="(max-width: 900px) 300px, 400px" />
+                  <Image src="/assets/faisal-zahoor.jpg" alt="Portrait of Faisal Zahoor" width={800} height={800} priority sizes="(max-width: 900px) 300px, 400px" />
                 </div>
                 {heroChips.map((c, i) => (
                   <div key={c.name} className={`chip chip--${i + 1}`}>
